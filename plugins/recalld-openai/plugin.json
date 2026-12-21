@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "recalld",
+  "version": "0.1.0",
+  "description": "Long-term memory for ChatGPT and Codex, shared across your tools. US region.",
+  "author": {
+    "name": "recalld",
+    "url": "https://recalld.ai"
+  },
+  "homepage": "https://recalld.ai",
+  "repository": "https://github.com/bit-robotics/recalld-plugins",
+  "license": "MIT",
+  "keywords": ["memory", "recalld", "context"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Recalld",
+        "shortDescription": "Long-term memory for agents",
+        "longDescription": "Recalld gives ChatGPT and Codex a long-term memory. The agent remembers your preferences, your decisions and your finished work across chats and sessions. Tell it a lasting instruction once and it is kept as a standing rule. Decisions and findings are saved per project, and the agent looks them up when you come back to the topic. Connect another tool to the same Recalld agent and they share one memory. Sign in with your browser, no API key needed. This plugin is for Recalld accounts in the US region.",
+        "developerName": "recalld",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://recalld.ai",
+        "supportURL": "https://github.com/bit-robotics/recalld-plugins/issues",
+        "privacyPolicyURL": "https://recalld.ai/legal/privacy",
+        "termsOfServiceURL": "https://recalld.ai/legal/terms",
+        "defaultPrompt": [
+          "Always answer briefly. Save this as a standing rule.",
+          "Remember for this project: we release every Tuesday.",
+          "What did we decide about the release schedule?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
